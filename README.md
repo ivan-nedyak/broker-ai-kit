@@ -50,7 +50,7 @@ Gemini не поддерживается: в тестах он отказыва�
 
 ### Claude — Pro, Max, Team, Enterprise
 1. Customize → Plugins → Add → Add marketplace → Add from a repository
-2. Вставьте: `Bejika-viking/broker-ai-kit`
+2. Вставьте: `ivan-nedyak/broker-ai-kit`
 3. Установите плагин **broker-ai-kit**
 
 В настройках должно быть включено «Code execution and file creation».
@@ -69,9 +69,9 @@ Gemini не поддерживается: в тестах он отказыва�
 
 **Если компьютера нет:**
 1. Скачайте архив на телефон по прямой ссылке:
-   - Радар клиентов — [client-radar.zip](https://github.com/Bejika-viking/broker-ai-kit/raw/main/dist/client-radar.zip)
-   - Конструктор КП — [kp-constructor.zip](https://github.com/Bejika-viking/broker-ai-kit/raw/main/dist/kp-constructor.zip)
-   - Humanizer RU — [humanizer-ru.zip](https://github.com/Bejika-viking/broker-ai-kit/raw/main/dist/humanizer-ru.zip)
+   - Радар клиентов — [client-radar.zip](https://github.com/ivan-nedyak/broker-ai-kit/raw/main/dist/client-radar.zip)
+   - Конструктор КП — [kp-constructor.zip](https://github.com/ivan-nedyak/broker-ai-kit/raw/main/dist/kp-constructor.zip)
+   - Humanizer RU — [humanizer-ru.zip](https://github.com/ivan-nedyak/broker-ai-kit/raw/main/dist/humanizer-ru.zip)
 2. Откройте приложение Claude, прикрепите архив в новый чат и напишите: «Установи этот скилл»
 3. Claude покажет карточку скилла — нажмите «Сохранить»
 
@@ -79,7 +79,7 @@ Apify подключается так же: Настройки → Коннек�
 
 ### Claude Code
 ```
-/plugin marketplace add Bejika-viking/broker-ai-kit
+/plugin marketplace add ivan-nedyak/broker-ai-kit
 /plugin install broker-ai-kit@broker-ai-kit
 ```
 Автообновление: `/plugin` → Marketplaces → broker-ai-kit → Enable auto-update.
